@@ -51,7 +51,7 @@ _Your fansly authentication token goes here_
 _Your browsers user agent goes here_
 
 ``Options > show_downloads = False``
-_Turn this to true, if you want to see downloaded files names during scraping process_
+_Turn this to "True", if you want to see downloaded files names during scraping process_
 
 ``Options > download_media_previews = True``
 _Downloads media previews, if not turned "False"_
