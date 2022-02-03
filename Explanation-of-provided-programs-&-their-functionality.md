@@ -28,6 +28,7 @@ I would be pleased to know if this program has worked for you, if you are using 
 ***
 ### 3. Updater
 `Supports Windows, Linux & macOS`
+
 This is another ease of access software, that gives you the ability to automatically update all software related to the Avnsx/fansly repository.
 
 You just click on it, and it checks for your version. If your version is lower than the newest version provided in the GitHub repository, it will ask you if you wish to update to the newest version, else it'll tell you that you are already on the newest version.
