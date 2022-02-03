@@ -6,7 +6,7 @@ This repository is currently maintaining 3 programs & a configuration file calle
 `Supports Windows, Linux & macOS`
 
 This is the main program, its job is to scrape a fansly creators profile & messages for media content.
-When booted up, it will try to read a configuration file called config.ini, which needs to have specific information that allows fansly scraper to run directly off your account and have access to the content that your account has access to (stuff that you bought / that is only available to your account for whatever reason). This is why it is important for you to make sure your configuration file is properly set up. You can read more about it to Get Started. Essentially it logs into your account, pretending you are browsing fansly, but actually it's downloading each media content one by one(intentionally not threading, because of fanslys rate limit), while on Fanslys network traffic it looks like you are basically scrolling down forever, loading every image / video one by one. An authentication token is required for this program to do its job, due to the way the fansly API is working.
+When booted up, it will try to read a configuration file called config.ini, which needs to have specific information that allows fansly scraper to run directly off your account and have access to the content that your account has access to (stuff that you bought / that is only available to your account for whatever reason). This is why it is important for you to make sure your configuration file is properly set up. You can read more about it to [Get Started](https://github.com/Avnsx/fansly/wiki/Get-Started). Essentially it logs into your account, pretending you are browsing fansly, but actually it's downloading each media content one by one(intentionally not threading, because of fanslys rate limit), while on Fanslys network traffic it looks like you are basically scrolling down forever, loading every image / video one by one. An authentication token is required for this program to do its job, due to the way the fansly API is working.
 
 ***
 
@@ -17,7 +17,7 @@ This is a sophisticated, but invasive, way to automatically get your account's a
 
 The way this program works is by first checking, your default browsers local storage. This is the place where fansly saves their authentication tokens, which are definitely required for fansly scraper to run. If it finds the required data (authentication token); it will save it to the configuration file (config.ini), together with the newest Google Chrome user agent, regardless if you are using chrome or not. If it does not find the token there, it will check your browser's website account:password storage (for fansly.com), to see how many fansly accounts you have saved there. If you have only one saved, it will automatically log itself in, with the acc:pw combo and generate an authentication token that way & afterwards save it to config.ini together with your default browsers user agent. Else it will ask you which account you would like to use (you have to verify by pressing ``y`` or ``n``, if it asks you to) and than also save it's authentication token to config.ini together with your default browsers user agent.
 
-This entire program only exists, for ease of access, to Fansly Scraper. Other ways ever user of it, would have to manually get the token just as described in the Get Started section of this Wiki. (automatic configurator: 1 click, approx 10-30 seconds, vs manual way: 8 steps and 10 minutes of your time)
+This entire program only exists, for ease of access, to Fansly Scraper. Other ways ever user of it, would have to manually get the token just as described in the [Get Started](https://github.com/Avnsx/fansly/wiki/Get-Started) section of this Wiki. (automatic configurator: 1 click, approx 10-30 seconds, vs manual way: 8 steps and 10 minutes of your time)
 
 This program is not guaranteed to work, since there's a variety of operating systems out there and every PC has a different configuration and file/directory hierarchy. But it is definitely worth a try.
 
@@ -40,14 +40,14 @@ This is the configuration file, it directly lets you influence how each program 
 
 Generally speaking; if you do want something to happen, set that option to ``True`` else set it to ``False``
 
-``TargetedCreator > username = MyCreatorsName``
+``TargetedCreator > username = ReplaceMe``
 _Setting allows you to chose what content creator you want to scrape_
 
 ``MyAccount > authorization_token = ReplaceMe``
-_Your fansly authentication token goes here, read the Get Started wiki page for more assistance_
+_Your fansly authentication token goes here_
 
 ``MyAccount > user_agent = ReplaceMe``
-_Your browsers user agent goes here, read the Get Started wiki page for more assistance_
+_Your browsers user agent goes here_
 
 ``Options > show_downloads = False``
 _Turn this to true, if you want to see downloaded files names during scraping process_
