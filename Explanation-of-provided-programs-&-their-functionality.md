@@ -1,0 +1,65 @@
+This repository is currently maintaining 3 programs & a configuration file called ``config.ini``. Each of those components is decribed closer in the following.
+
+***
+
+### 1. Fansly Scraper
+`Supports Windows, Linux & macOS`
+
+This is the main program, its job is to scrape a fansly creators profile & messages for media content.
+When booted up it will try to read a configuration file called config.ini, which needs to have specific information that allows fansly scraper to run directly off your account and have access to the content that your account has access to (stuff that you bought / that is only available to your account for whatever reason). This is why it is important for you to make sure your configuration file is properly set up. You can read more about it in Get Started. Basically it logs into your account, pretending you are browsing fansly, but actually it's downloading each media content one by one(intentionally not threading, because of fanslys rate limit), while on Fanslys network traffic it looks like you are basically scrolling down forever, loading every image / video one by one. A authentication token is required for this program to do its job, due to the way the fansly API is working.
+
+***
+
+### 2. Automatic Configurator
+`Supports ONLY Windows & You to have to have recently logged into fansly in any of the following browsers: Chrome, FireFox, Opera, Brave or Microsoft Edge and one of those browsers has to be set as your default browser in windows settings`
+
+This is a sophisticated, but invasive, way to automatically get your accounts authentication token out of your browser. If it is successful, it will overwrite the config.ini file with the required token & user agent to run fansly scraper, for you. Afterwards, all you'll have to do is open config.ini and type in your targeted fansly creators username into it & save the file.
+
+The way this program works is by first checking, your default browsers local cache. This is the place where fansly saves their authentication tokens, which are definitely required for fansly scraper to run. If it finds the required data (authentication token); it will save it to the configuration file (config.ini), together with the newest google chrome user agent, regardless if you are using chrome or not. If it does not find the token there, it will check your browsers website account:password storage, to see how many fansly accounts you have saved there. If you have only one saved, it will automatically log itsself in, with the acc:pw combo and generate a authentication token that way & afterwards save it to config.ini together with your default browsers user agent.
+
+This entire program only exists, for ease of access to Fansly Scraper. Otherways ever user of it, would have to manually get the token just as described in the Get Started section of this Wiki. (automatic configurator: 1 click, aprox 10-30 seconds vs manual way: 8 steps and 10 minutes of your time)
+
+This program is not guranteed to work, since there's a variety of operation systems out there and every PC has a different configuration and file/directory hierarchy. But its definetly worth a try.
+
+I will personally also not extend it's support for Linux and macOS, but I would be pleased if users of such operation systems would [open a pull request](https://github.com/Avnsx/fansly/pulls) providing such updates.
+
+I would be pleased to know if this program has worked for you, if you are using Windows in [Discussions > auto_config Results](https://github.com/Avnsx/fansly/discussions/8)
+
+***
+### 3. updater
+`Supports Windows, Linux & macOS`
+This is another ease of access software, that gives you the ability to automatically update all software related to the Avnsx/fansly repository.
+
+You just click on it and it checks for your version, if your version is lower then the newest version provided in the GitHub repository, it will ask you if you wish to update to the newest version, else it'll tell you that you are already on the newest version.
+
+If you use the updater; _your configured settings are not changed_ (you don't need to go through the process of configuring fansly scraper again). If there are new settings they are added automatically with their default settings.
+
+***
+### 4. config.ini
+This is the configuration file, it directly lets you influence how each program acts.
+
+Generally speaking; if you do want something to happen set that option to ``True`` else set it to ``False``
+
+``TargetedCreator > username = MyCreatorsName``
+_Setting allows you to chose what content creator you want to scrape_
+
+``MyAccount > authorization_token = ReplaceMe``
+_Your fansly authentication token goes here, read the Get Started wiki page for more assistance_
+
+``MyAccount > user_agent = ReplaceMe``
+_Your browsers user agent goes here, read the Get Started wiki page for more assistance_
+
+``Options > show_downloads = False``
+_Turn this to true, if you want to see downloaded files names during scraping process_
+
+``Options > download_media_previews = True``
+_Downloads media previews, if not turned "False"_
+
+``Options > update_recent_download = False``
+_Allows you to update recent downloaded folders_
+
+``Options > open_folder_when_finished = True``
+_Opens the folder after the download is finished_
+
+``Other > version = 0.3``
+_Do not edit this; versioning changes automatically_
