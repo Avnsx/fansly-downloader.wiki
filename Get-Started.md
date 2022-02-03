@@ -13,4 +13,4 @@ Hey if you landed here; you most likely encountered a bug with Automatic Configu
 
 ***
 
-After completing any of the configuration tutorials [Quick Start](https://github.com/Avnsx/fansly/edit/main/README.md#quick-start) / [Get Started](https://github.com/Avnsx/fansly/wiki/Get-Started); in the future you'll only need to change the creator name for Targeted Creator > Username in ``config.ini`` for every further use case on other creators.
+After completing any of the configuration tutorials [Quick Start](https://github.com/Avnsx/fansly#quick-start) / [Get Started](https://github.com/Avnsx/fansly/wiki/Get-Started); in the future you'll only need to change the creator name for Targeted Creator > Username in ``config.ini`` for every further use case on other creators.
