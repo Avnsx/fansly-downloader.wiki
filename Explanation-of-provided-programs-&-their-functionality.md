@@ -33,7 +33,7 @@ This is another ease of access software, that gives you the ability to automatic
 
 You just click on it, and it checks for your version. If your version is lower than the newest version provided in the GitHub repository, it will ask you if you wish to update to the newest version, else it'll tell you that you are already on the newest version.
 
-If you use the updater; _your configured settings are not changed_ (you don't need to go through the process of configuring fansly scraper again). If there are new settings, they are added automatically with their default settings.
+If you use the updater; _your configured settings are not changed_ (you don't need to go through the process of configuring fansly scraper again). If there are new configuration options, they are added automatically with their default values. 🚀
 
 ***
 ### 4. config.ini
