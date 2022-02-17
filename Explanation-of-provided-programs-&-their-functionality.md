@@ -43,6 +43,8 @@ This is the configuration file, it directly lets you influence how each program 
 
 Generally speaking; if you do want something to happen, set that option to ``True`` else set it to ``False``
 
+You're expected to change the ``ReplaceMe``'s with your custom values
+
 ``TargetedCreator > username = ReplaceMe``
 _Setting allows you to chose what content creator you want to scrape_
 
