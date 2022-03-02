@@ -19,13 +19,13 @@ This is a sophisticated, but invasive, way to automatically get your account's a
 
 The way this program works is by first checking, your default browsers local storage. This is the place where fansly saves their authentication tokens, which are definitely required for fansly scraper to run. If it finds the required data (authentication token); it will save it to the configuration file (config.ini), together with the newest Google Chrome user agent, regardless if you are using chrome or not. If it does not find the token there, it will check your browser's website account:password storage (for fansly.com), to see how many fansly accounts you have saved there. If you have only one saved, it will automatically log itself in, with the acc:pw combo and generate an authentication token that way & afterwards save it to config.ini together with your default browsers user agent. Else it will ask you which account you would like to use (you have to verify by pressing ``y``(yes) or ``n``(no), if it asks you to) and than also save it's authentication token to config.ini together with your default browsers user agent.
 
-This entire program only exists, for ease of access, to Fansly Scraper. Other ways every user of the scraper, would have to manually get the token just as described in the [Get Started](https://github.com/Avnsx/fansly/wiki/Get-Started) section of this Wiki. (automatic configurator: 1 click, approx 10-30 seconds, vs manual way: 8 steps and 3-5 minutes of your time)
+This entire program only exists, for ease of access, to Fansly Scraper. Other ways every user of the scraper, would have to manually get the token just as described in the [Get Started](https://github.com/Avnsx/fansly/wiki/Get-Started) section of this Wiki. (automatic configurator: 1 click, approx 10-30 seconds, vs manual way: 7 steps and 3-5 minutes of your time)
 
 This program is not guaranteed to work, since there's a variety of operating systems out there and every PC has a different configuration and file/directory hierarchy. But it is definitely worth a try.
 
 I will personally also not extend its support for Linux and macOS, but I would be pleased if users of such operating systems would [open a pull request](https://github.com/Avnsx/fansly/pulls) providing such updates.
 
-I would be pleased to know if this program has worked for you, if you are using Windows in [Discussions > auto_config Results](https://github.com/Avnsx/fansly/discussions/8)
+Please give feedback if the program automatic configurator worked for you in [Discussions > auto_config Results](https://github.com/Avnsx/fansly/discussions/8)
 
 ***
 ### 3. Updater
