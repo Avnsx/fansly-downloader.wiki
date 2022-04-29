@@ -43,13 +43,13 @@ This is the configuration file, it directly lets you influence how each program 
 
 #### **You're expected to change the ``ReplaceMe``'s with your custom values**
 ``TargetedCreator > username = ReplaceMe``
-_Setting allows you to chose what content creator you want to scrape_
+_Type the name of the creator you want to scrape here_
 
 ``MyAccount > authorization_token = ReplaceMe``
 _Your fansly authentication token goes here_
 
 ``MyAccount > user_agent = ReplaceMe``
-_Your browsers user agent goes here_
+[_Your browsers user agent goes here_](http://whatsmyuseragent.org/)
 
 #### **Below can only be set to ``True`` or ``False``**
 
@@ -60,7 +60,7 @@ _Turn this to "True", if you want to see downloaded files names during scraping 
 _Downloads media previews, if not turned "False"_
 
 ``Options > update_recent_download = False``
-_Allows you to update recent downloaded folders_
+[_Allows you to update recent downloaded folders_](https://github.com/Avnsx/fansly/discussions/16)
 
 ``Options > open_folder_when_finished = True``
 _Opens the folder after the download is finished_
