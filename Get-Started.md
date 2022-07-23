@@ -3,7 +3,7 @@ Hey if you landed here; you most likely encountered a bug with Automatic Configu
 [Click me if you want to know why this is required!](https://github.com/Avnsx/fansly/wiki/Explanation-of-provided-programs-&-their-functionality#1-fansly-scraper)
 
 # Manual Way
-1. Make sure you have registered an account on fansly and are logged in with it in your browser, or you'll not be able to get an authorization token from Developer Console.
+1. Make sure you have registered an account on fansly and are logged in with it in your browser and are currently using that browser to browse fansly (or you'll not be able to get an authorization token through your browsers developer console, which you are supposed to in this tutorial)
 2. Go to whatever creator's account page and open your browsers developer console (Most often Key: F12)
 3. Reload the website by using the rotating arrow symbol to the left of your browsers search bar(Key: F5), while the developer console is open. Now do the steps on the following picture:
 4. ![Developer Tools Instruction](https://i.imgur.com/jzmZZyB.png)
