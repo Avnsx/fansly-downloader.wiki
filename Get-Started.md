@@ -5,7 +5,7 @@ Hey if you landed here; you most likely encountered a bug with Automatic Configu
 # Manual Way
 1. Make sure you have registered an account on fansly and are logged in with it in your browser and are currently using that browser to browse fansly (or you'll not be able to get an authorization token through your browsers developer console, which you are supposed to in this tutorial)
 2. Go to whatever creator's account page and open your browsers developer console (Most often Key: F12)
-3. Reload the website by using the rotating arrow symbol to the left of your browsers search bar(Key: F5), while the developer console is open. Now do the steps on the following picture:
+3. Reload the website by using the rotating arrow symbol to the left of your browsers search bar(Key: F5), while having the developer console open. Now do the steps on the following picture:
 4. ![Developer Tools Instruction](https://i.imgur.com/jzmZZyB.png)
 5. Now paste both of the strings - that were on the right side of ``authorization:`` & ``User-Agent:`` - which you just copied, as shown in the picture above. Into the configuration file (config.ini) and replace the two strings with their corresponding values. (1. ``[MyAccount]`` > ``Authorization_Token=`` paste the value for ``authorization:``; 2. ``[MyAccount]`` > ``User_Agent=`` paste the value for ``User-Agent:``.
 6. Replace the value for ``[TargetedCreator]`` > ``Username=`` with whatever content creator you wish.
