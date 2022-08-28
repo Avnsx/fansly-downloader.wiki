@@ -51,19 +51,28 @@ _Your fansly authentication token goes here_
 ``MyAccount > user_agent = ReplaceMe``
 [_Your browsers user agent goes here_](http://whatsmyuseragent.org/)
 
-#### **Below can only be set to ``True`` or ``False``**
+#### Format: **Category > Subcategory = Values which can be set for it** (one value for each setting at a time!)
 
-``Options > show_downloads = False``
-_Turn this to "True", if you want to see downloaded files names during scraping process_
+``Options > show_downloads = True or False``
+_Decides whether downloaded files names are visible during the scraping process_
 
-``Options > download_media_previews = True``
-_Downloads media previews, if not turned "False"_
+``Options > download_media_previews = True or False``
+_Decides whether media previews will be downloaded_
 
-``Options > update_recent_download = False``
-[_Allows you to update recent downloaded folders_](https://github.com/Avnsx/fansly/discussions/16)
+``Options > update_recent_download = True, False or Auto``
+[_Allows you to update recent downloaded folders, while making sure to not have duplicated files_](https://github.com/Avnsx/fansly/discussions/16)
 
-``Options > open_folder_when_finished = True``
-_Opens the folder after the download is finished_
+``Options > open_folder_when_finished = True or False``
+_Decides whether the download folder is opened once the download is finished_
 
-``Other > version = 0.3``
+``Options > naming_convention = Datepost or Standard``
+_Decides whether the downloads should be named by date uploaded or randomly_
+
+``Options > seperate_messages = True or False``
+_Decides whether the downloads from messages should be categorised into subfolders_
+
+``Options > seperate_previews = True or False``
+_Decides whether the downloads from previews should be categorised into subfolders_
+
+``Other > version = 0.3.4``
 _Do not edit this; versioning changes automatically_
