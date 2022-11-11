@@ -41,7 +41,7 @@ If you use the updater; _your configured settings are not changed_ (you don't ne
 ### 4. config.ini
 This is the configuration file, it directly lets you influence how each program acts.
 
-#### **You're expected to change the ``ReplaceMe``'s with your custom values**
+- **You're expected to change the ``ReplaceMe``'s with your custom values**
 ``TargetedCreator > username = ReplaceMe``
 _Type the name of the creator you want to scrape here_
 
@@ -51,7 +51,7 @@ _Your fansly authentication token goes here_
 ``MyAccount > user_agent = ReplaceMe``
 [_Your browsers user agent goes here_](http://whatsmyuseragent.org/)
 
-#### Format: **Category > Subcategory = Values which can be set for it** (one value for each setting at a time!)
+- Format: **Category > Subcategory = Values which can be set for it** (one value for each setting at a time!)
 
 ``Options > show_downloads = True or False``
 _Decides whether downloaded files names are visible during the scraping process_
