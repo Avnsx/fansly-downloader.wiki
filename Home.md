@@ -1,5 +1,5 @@
 
-# Welcome to the fansly wiki!
+# Welcome to the fansly scraper wiki!
 
 Here you will find more information about Fansly Scraper
 
