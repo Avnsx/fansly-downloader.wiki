@@ -77,5 +77,5 @@ _Decides whether the downloads from previews should be categorised into subfolde
 ``Options > download_directory = Local_directory or "C:\MyCustomFolderFilePath"``
 _Download files into the local folder or into a custom directory file path_
 
-``Other > version = 0.3.4``
+``Other > version = 0.3.6``
 _Do not edit this; versioning changes automatically_
