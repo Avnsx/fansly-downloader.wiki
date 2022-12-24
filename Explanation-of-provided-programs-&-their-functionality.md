@@ -65,7 +65,7 @@ _Decides whether media previews will be downloaded_
 ``Options > open_folder_when_finished = True or False``
 _Decides whether the download folder is opened once the download is finished_
 
-``Options > naming_convention = Datepost or Standard``
+``Options > naming_convention = Date_posted or Standard``
 _Decides whether the downloads should be named by date uploaded or randomly_
 
 ``Options > seperate_messages = True or False``
@@ -73,6 +73,9 @@ _Decides whether the downloads from messages should be categorised into subfolde
 
 ``Options > seperate_previews = True or False``
 _Decides whether the downloads from previews should be categorised into subfolders_
+
+``Options > download_directory = Local_directory or "C:\MyCustomFolderFilePath"``
+_Download files into the local folder or into a custom directory file path_
 
 ``Other > version = 0.3.4``
 _Do not edit this; versioning changes automatically_
