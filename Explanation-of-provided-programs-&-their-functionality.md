@@ -42,6 +42,7 @@ If you use the updater; _your configured settings are not changed_ (you don't ne
 This is the configuration file, it directly lets you influence how each program acts.
 
 - **You're expected to change the ``ReplaceMe``'s with your custom values**
+
 ``TargetedCreator > username = ReplaceMe``
 _Type the name of the creator you want to scrape here_
 
