@@ -75,7 +75,7 @@ _Decides whether the downloads from messages should be categorised into subfolde
 ``Options > seperate_previews = True or False``
 _Decides whether the downloads from previews should be categorised into subfolders_
 
-``Options > download_directory = Local_directory or "C:\MyCustomFolderFilePath"``
+``Options > download_directory = Local_directory or C:\MyCustomFolderFilePath``
 _Download files into the local folder or into a custom directory file path_
 
 ``Other > version = 0.3.6``
