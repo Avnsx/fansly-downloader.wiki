@@ -10,10 +10,12 @@ Hey if you landed here; you most likely encountered a bug with Automatic Configu
 2. If your browsers DevTools have not opened on the **Console Tab**, navigate to it
 3. Paste the following code in there:
    ```javascript
+   console.clear(); // cleanup console
    const activeSession = localStorage.getItem("session_active_session"); // get required key
    const { token } = JSON.parse(activeSession); // parse the json data
-   console.log("Authorization_Token =", token); // print the token value
-   console.log("User_Agent =", navigator.userAgent); // print the user agent string
+   console.log('%c➡️ Authorization_Token =', 'font-size: 12px; color: limegreen; font-weight: bold;', token); // print token
+   console.log('%c➡️ User_Agent =', 'font-size: 12px; color: yellow; font-weight: bold;', navigator.userAgent); // print user-agent
+
 1. The code should now visually display you the required authorization token & your browsers user-agent, inside the browser console
 1. Open fansly scrapers _config.ini_ file with any text editor and paste both values, into their respective fields inside the config file & save it
 1. Congratulations 🎉 Now just type in a name for ``[TargetedCreator]`` > ``Username=`` and you're good to go!
