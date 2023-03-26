@@ -5,7 +5,7 @@ Hey if you landed here; you most likely encountered a bug with Automatic Configu
 # Manual Set Up
 ➡️ **Make sure you have registered an account on fansly and are currently logged into it with your webbrowser**❗
 
-### Option 1: Browser Console [Effortless & Recommended]
+### Option 1: Console Tab [Effortless & Recommended]
 1. Open the [fansly website](https://fansly.com/home) and open your browsers [developer console](https://developer.chrome.com/docs/devtools/open/) (Most often Key: F12)
 2. If your browsers DevTools have not opened on the **Console Tab**, navigate to it
 3. Paste the following code in there:
@@ -19,7 +19,7 @@ Hey if you landed here; you most likely encountered a bug with Automatic Configu
 1. Congratulations 🎉 Now just type in a name for ``[TargetedCreator]`` > ``Username=`` and you're good to go!
 
 
-### Option 2: Developer Console [A little more advanced]
+### Option 2: Network Tab [A little more advanced]
 1. Go to whatever fansly creators account page and open your browsers [developer console](https://developer.chrome.com/docs/devtools/open/) (Most often Key: F12)
 2. Click on the "Network" tab in your developer console and reload the website by using the rotating arrow symbol to the left of your browsers address bar(Key: F5), while having the developer console open. Now do the steps on the following picture:
 3. [![Developer Tools Instruction](https://i.imgur.com/jzmZZyB.png)](https://camo.githubusercontent.com/116936537c4c1addf8410d9b0a67bedb27e814afc42f336be1ea085d422ab737/68747470733a2f2f692e696d6775722e636f6d2f6a7a6d5a5a79422e706e67)
