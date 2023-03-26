@@ -6,7 +6,7 @@ Hey if you landed here; you most likely encountered a bug with Automatic Configu
 ➡️ **Make sure you have registered an account on fansly and are currently logged into it with your webbrowser**❗
 
 ### Option 1: Console Tab [Effortless & Recommended]
-1. Open the [fansly website](https://fansly.com/home) and open your browsers [developer console](https://developer.chrome.com/docs/devtools/open/) (Most often Key: F12)
+1. Open the [fansly website](https://fansly.com/home) and your browsers [developer console](https://developer.chrome.com/docs/devtools/open/) (Most often Key: F12)
 2. If your browsers DevTools have not opened on the **Console Tab**, navigate to it
 3. Paste the following code in there & press Enter:
    ```javascript
