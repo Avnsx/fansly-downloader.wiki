@@ -1,4 +1,4 @@
-Hey if you landed here; you most likely encountered a bug with Automatic Configurator(main component of quick start) / it is not supported for your OS. This means you'll unfortunately have to spend 3-5 minutes on configuring Fansly Scraper manually. This process is only required to be done once, at the first boot up of fansly scraper! So don't worry!
+Hey if you landed here; you most likely encountered a bug with Automatic Configurator(main component of quick start) / it is not supported for your OS. This means you'll unfortunately have to spend a handful minutes on configuring Fansly Scraper manually. This process is only required to be done once, at the first boot up of fansly scraper! So don't worry!
 
 [Click me if you want to know why this is required!](https://github.com/Avnsx/fansly/wiki/Explanation-of-provided-programs-&-their-functionality#1-fansly-scraper)
 
