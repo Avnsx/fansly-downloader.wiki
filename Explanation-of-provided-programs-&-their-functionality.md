@@ -55,7 +55,7 @@ _Your fansly authentication token goes here_
 - Format: **Category > Subcategory = Values which can be set for it** (one value for each setting at a time!)
 
 ``Options > download_mode = Normal, Timeline, Messages, Single or Collection``
-_Decides what parts of a fansly creator should be scraped_
+_Decides what parts of a fansly creators content should be scraped_
 
 ``Options > show_downloads = True or False``
 _Decides whether downloaded files names are visible during the scraping process_
@@ -69,8 +69,8 @@ _Decides whether media previews will be downloaded_
 ``Options > open_folder_when_finished = True or False``
 _Decides whether the download folder is opened once the download is finished_
 
-``Options > naming_convention = Date_posted or Standard``
-_Decides whether the downloads should be named by date uploaded or randomly_
+``Options > download_directory = Local_directory or C:\MyCustomFolderFilePath``
+_Download files into the local folder or into a custom directory file path_
 
 ``Options > seperate_messages = True or False``
 _Decides whether the downloads from messages should be categorised into subfolders_
@@ -78,8 +78,8 @@ _Decides whether the downloads from messages should be categorised into subfolde
 ``Options > seperate_previews = True or False``
 _Decides whether the downloads from previews should be categorised into subfolders_
 
-``Options > download_directory = Local_directory or C:\MyCustomFolderFilePath``
-_Download files into the local folder or into a custom directory file path_
+``Options > utilise_duplicate_threshold = True or False``
+_Prevents unnecessary computation or requests to fansly_
 
 ``Other > version = 0.3.6``
 _Do not edit this; versioning changes automatically_
