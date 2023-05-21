@@ -54,8 +54,8 @@ _Your fansly authentication token goes here_
 
 - Format: **Category > Subcategory = Values which can be set for it** (one value for each setting at a time!)
 
-``Options > download_mode = Normal, Single or Collection``
-_Decides whether downloaded files names are visible during the scraping process_
+``Options > download_mode = Normal, Timeline, Messages, Single or Collection``
+_Decides what parts of a fansly creator should be scraped_
 
 ``Options > show_downloads = True or False``
 _Decides whether downloaded files names are visible during the scraping process_
