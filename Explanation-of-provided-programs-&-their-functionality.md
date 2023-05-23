@@ -63,9 +63,6 @@ _Decides whether downloaded files names are visible during the scraping process_
 ``Options > download_media_previews = True or False``
 _Decides whether media previews will be downloaded_
 
-``Options > update_recent_download = True, False or Auto``
-[_Allows you to update recent downloaded folders, while making sure to not have duplicated files_](https://github.com/Avnsx/fansly/discussions/16)
-
 ``Options > open_folder_when_finished = True or False``
 _Decides whether the download folder is opened once the download is finished_
 
