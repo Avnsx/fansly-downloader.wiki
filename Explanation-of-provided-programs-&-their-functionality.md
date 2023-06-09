@@ -7,6 +7,7 @@ When the program is booted up, it will try to read a configuration file called c
 
 Fansly Downloader needs an authentication token and a user-agent to be able to utilise the fansly API. They can be interactively set up by the program, when it is launched for the first time.
 
+Finally please make sure not to remove the ``id`` and ``hash`` out of downloaded filenames, as it will break the de-duplication algorithms.
 
 ***
 ## Explanation of config.ini
