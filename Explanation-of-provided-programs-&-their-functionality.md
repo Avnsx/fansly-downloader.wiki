@@ -1,82 +1,47 @@
-This repository is currently maintaining 3 programs & a configuration file called ``config.ini``. Each of those components is described closer in the following.
+## Fansly Downloader
+`Compatible with Windows, Linux & macOS or python 3.7+`
+
+When the program is booted up, it will try to read a configuration file called config.ini, which needs to have specific information that allows the downloader to run directly through your fansly account and have access to the content that your account has access to (stuff that you bought / that is only available to your account for whatever reason). This is why it is important for you to make sure your configuration file is properly set up. You can read more about it on [Get Started](https://github.com/Avnsx/fansly/wiki/Get-Started). Essentially it logs into your account, pretending you are browsing fansly, but actually it's downloading each media content one after another, while on Fanslys network traffic it looks like you are basically opening different sections of the website and are scrolling down forever, which would result in loading every image / video available.
+
+Fansly Downloader needs an authentication token and user-agent to work with the fansly API. They can be interactively set up by the program, when it is launched for the first time.
+
 
 ***
+## Explanation of config.ini
 
-### 1. Fansly Scraper
-`Supports Windows, Linux & macOS`
+The `config.ini` file is a configuration file that allows you to directly influence the behavior of Fansly Downloader. It contains various settings that you can change to suit your needs.
 
-This is the main program, its job is to scrape a fansly creators profile & messages for media content.
-When booted up, it will try to read a configuration file called config.ini, which needs to have specific information that allows fansly scraper to run directly through your fansly account and have access to the content that your account has access to (stuff that you bought / that is only available to your account for whatever reason). This is why it is important for you to make sure your configuration file is properly set up. You can read more about it to [Get Started](https://github.com/Avnsx/fansly/wiki/Get-Started). Essentially it logs into your account, pretending you are browsing fansly, but actually it's downloading each media content one by one(intentionally not threading, because of fanslys rate limit), while on Fanslys network traffic it looks like you are basically scrolling down forever, loading every image / video one by one. An authentication token is required for this program to do its job, due to the way the fansly API is working.
+To be able to use fansly-downloader at all, you are _forcefully required to replace_ the `ReplaceMe` placeholders with the appropriate values for each setting. Specifically these settings can be set semi-automatically (interactively by your written input - simple `yes` or `no` questions), by first launching fansly downloader which will basically start it in a "Tutorial" kind of mode.
 
-***
+Settings within the `Options` category are _not mandatory to modify_ and can be left on default values.
 
-### 2. Automatic Configurator
-`Supports ONLY Windows & You to have to have recently logged into fansly in any of the following browsers: Chrome, FireFox, Opera, Brave or Microsoft Edge and one of those browsers has to be set as your default browser in windows settings`
+#### **Here's a breakdown of the different settings**:
 
-This is a sophisticated, but invasive, way to automatically get your account's authentication token out of your browser. If it is successful, it will overwrite the config.ini file with the required token & user agent to run fansly scraper, for you. Afterwards, all you'll have to do is open config.ini and type in your targeted fansly creators username into it & save the file.
+1. `TargetedCreator > username`: This setting determines the name of the creator you want to scrape. You should replace `ReplaceMe` with the desired creator's name.
 
-**Under circumstances the configurator might close your browser, so please make sure you have saved any important work before you launch it.**
+2. `MyAccount > authorization_token`: This setting requires your fansly authentication token. You should replace `ReplaceMe` with your own token.
 
-The way this program works is by first checking, your default browsers local storage. This is the place where fansly saves their authentication tokens, which are definitely required for fansly scraper to run. If it finds the required data (authentication token); it will save it to the configuration file (config.ini), together with the newest Google Chrome user agent, regardless if you are using chrome or not. If it does not find the token there, it will check your browser's website account:password storage (for fansly.com), to see how many fansly accounts you have saved there. If you have only one saved, it will automatically log itself in, with the acc:pw combo and generate an authentication token that way & afterwards save it to config.ini together with your default browsers user agent. Else it will ask you which account you would like to use (you have to verify by pressing ``y``(yes) or ``n``(no), if it asks you to) and than also save it's authentication token to config.ini together with your default browsers user agent.
+3. `MyAccount > user_agent`: This setting requires your browser's user agent. You can also find your user agent by visiting [this website](https://www.whatismyip.com/user-agent/). Replace `ReplaceMe` with your user agent.
 
-This entire program only exists, for ease of access, to Fansly Scraper. Other ways every user of the scraper, would have to manually get the token just as described in the [Get Started](https://github.com/Avnsx/fansly/wiki/Get-Started) section of this Wiki. (automatic configurator: 1 click, approx 10-30 seconds, vs manual way: 7 steps and 3-5 minutes of your time)
+#### **The following settings are under the `Options` category**:
 
-This program is not guaranteed to work, since there's a variety of operating systems out there and every PC has a different configuration and file/directory hierarchy. But it is definitely worth a try.
+4. `download_mode`: Determines what parts of a fansly creator's content should be scraped. You can choose from the following values: `Normal, Timeline, Messages, Single or Collection`. **Only one value can be set at a time!**
 
-I will personally also not extend its support for Linux and macOS, but I would be pleased if users of such operating systems would [open a pull request](https://github.com/Avnsx/fansly/pulls) providing such updates.
+5. `show_downloads`: Decides whether the downloaded file names are visible during the scraping process. Set it to either `True` **or** `False`.
 
-Please give feedback if the program automatic configurator worked for you in [Discussions > auto_config Results](https://github.com/Avnsx/fansly/discussions/8)
+6. `download_media_previews`: Determines whether media previews will be downloaded. Set it to either `True` **or** `False`.
 
-***
-### 3. Updater
-`Supports Windows, Linux & macOS`
+7. `open_folder_when_finished`: Decides whether the download folder will be opened once the download is finished. Set it to either `True` **or** `False`.
 
-This is another ease of access software, that gives you the ability to automatically update all software related to the Avnsx/fansly repository.
+8. `download_directory`: Determines where the downloaded files will be saved. Choose between saving them in the local folder (`Local_directory`) or specifying a custom directory file path (e.g., `C:\MyCustomFolderFilePath`).
 
-You just click on it, and it checks for your version. If your version is lower than the newest version provided in the GitHub repository, it will ask you if you wish to update to the newest version, else it'll tell you that you are already on the newest version.
+9. `separate_messages`: Determines whether the downloads from messages should be categorized into subfolders. Set it to either `True` **or** `False`.
 
-If you use the updater; _your configured settings are not changed_ (you don't need to go through the process of configuring fansly scraper again). If there are new configuration options, they are added automatically with their default values. 🚀
+10. `separate_previews`: Determines whether the downloads from previews should be categorized into subfolders. Set it to either `True` **or** `False`.
+11. `separate_timeline`: Determines whether the downloads from timeline should be categorized into subfolders. Set it to either `True` **or** `False`.
 
-***
-### 4. config.ini
-This is the configuration file, it directly lets you influence how each program acts.
+12. `utilize_duplicate_threshold`: Prevents unnecessary computation or requests to fansly. Set it to either `True` **or** `False`. The only time you would ever want to disable this, is when you were recently downloading something and in the middle of the download fansly-downloader crashed and now you want to complete downloading to the end of the content (e.g. last 50% of content).
 
-- **You're expected to change the ``ReplaceMe``'s with your custom values**
+#### **The following setting is under the `Other` category**:
 
-``TargetedCreator > username = ReplaceMe``
-_Type the name of the creator you want to scrape here_
-
-``MyAccount > authorization_token = ReplaceMe``
-_Your fansly authentication token goes here_
-
-``MyAccount > user_agent = ReplaceMe``
-[_Your browsers user agent goes here_](http://whatsmyuseragent.org/)
-
-- Format: **Category > Subcategory = Values which can be set for it** (one value for each setting at a time!)
-
-``Options > download_mode = Normal, Timeline, Messages, Single or Collection``
-_Decides what parts of a fansly creators content should be scraped_
-
-``Options > show_downloads = True or False``
-_Decides whether downloaded files names are visible during the scraping process_
-
-``Options > download_media_previews = True or False``
-_Decides whether media previews will be downloaded_
-
-``Options > open_folder_when_finished = True or False``
-_Decides whether the download folder is opened once the download is finished_
-
-``Options > download_directory = Local_directory or C:\MyCustomFolderFilePath``
-_Download files into the local folder or into a custom directory file path_
-
-``Options > seperate_messages = True or False``
-_Decides whether the downloads from messages should be categorised into subfolders_
-
-``Options > seperate_previews = True or False``
-_Decides whether the downloads from previews should be categorised into subfolders_
-
-``Options > utilise_duplicate_threshold = True or False``
-_Prevents unnecessary computation or requests to fansly_
-
-``Other > version = 0.3.6``
-_Do not edit this; versioning changes automatically_
+13. `version`: Indicates the version of the program. It is automatically changed by the system, so you should not edit it manually.
