@@ -1,4 +1,4 @@
-Hey if you landed here, you'll unfortunately have to spend a handful minutes on configuring Fansly Scraper manually. This process is only required to be done once, at the very first boot up of fansly downloader! So don't worry!
+Hey if you landed here, you'll unfortunately have to spend a handful of minutes on configuring Fansly Scraper manually. This process is only required to be done once, at the very first boot up of fansly downloader! So don't worry!
 
 [Click me if you want to know why this is required!](https://github.com/Avnsx/fansly-downloader/wiki/Explanation-of-provided-programs-&-their-functionality#fansly-downloader)
 
