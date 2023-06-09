@@ -15,7 +15,6 @@ The `config.ini` file is a configuration file that allows you to directly influe
 
 To be able to use fansly-downloader at all, you are _forcefully required to replace_ the `ReplaceMe` placeholders with the appropriate values for each setting. Specifically these settings can be set semi-automatically (interactively by your written input - simple `yes` or `no` questions), by first launching fansly downloader which will basically start it in a "Tutorial" kind of mode.
 
-Settings within the `Options` category are _not mandatory to modify_ and can be left on default values.
 
 #### **Here's a breakdown of the different settings**:
 
@@ -26,6 +25,7 @@ Settings within the `Options` category are _not mandatory to modify_ and can be 
 3. `MyAccount > user_agent`: This setting requires your browser's user agent. You can also find your user agent by visiting [this website](https://www.whatismyip.com/user-agent/). Replace `ReplaceMe` with your user agent.
 
 #### **The following settings are under the `Options` category**:
+Settings within this category are _not mandatory to modify_ and can be left on default values.
 
 4. `download_mode`: Determines what parts of a fansly creator's content should be scraped. You can choose from the following values: `Normal, Timeline, Messages, Single or Collection`. **Only one value can be set at a time!**
 
