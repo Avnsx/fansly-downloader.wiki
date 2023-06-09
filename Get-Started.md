@@ -1,6 +1,6 @@
-Hey if you landed here; you most likely encountered a bug with Automatic Configuration(main component of quick start) or it is not supported for your Operating System. This means you'll unfortunately have to spend a handful minutes on configuring Fansly Scraper manually. This process is only required to be done once, at the first boot up of fansly scraper! So don't worry!
+Hey if you landed here, you'll unfortunately have to spend a handful minutes on configuring Fansly Scraper manually. This process is only required to be done once, at the very first boot up of fansly downloader! So don't worry!
 
-[Click me if you want to know why this is required!](https://github.com/Avnsx/fansly/wiki/Explanation-of-provided-programs-&-their-functionality#1-fansly-scraper)
+[Click me if you want to know why this is required!](https://github.com/Avnsx/fansly-downloader/wiki/Explanation-of-provided-programs-&-their-functionality#fansly-downloader)
 
 # Manual Set Up
 ➡️ **Make sure you have registered an account on fansly and are currently logged into it with your webbrowser**❗
