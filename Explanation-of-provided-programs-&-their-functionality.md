@@ -19,16 +19,23 @@ To be able to use fansly-downloader at all, you are _forcefully required to repl
 
 #### **Here's a breakdown of the different settings**:
 
-1. `TargetedCreator > username`: This setting determines the name of the creator you want to scrape. You should replace `ReplaceMe` with the desired creator's name.
+1. `TargetedCreator > username`: Determines the name of the creator you want to scrape. Replace `ReplaceMe` with the desired creator's name.
 
-2. `MyAccount > authorization_token`: This setting requires your fansly authentication token. You should replace `ReplaceMe` with your own token.
+2. `MyAccount > authorization_token`: Requires your fansly authentication token. Replace `ReplaceMe` with your own [authorization token](https://github.com/Avnsx/fansly-downloader/wiki/Get-Started#manual-set-up).
 
-3. `MyAccount > user_agent`: This setting requires your browser's user agent. You can also find your user agent by visiting [this website](https://www.whatismyip.com/user-agent/). Replace `ReplaceMe` with your user agent.
+3. `MyAccount > user_agent`: Requires your [browser's user agent](https://www.whatismyip.com/user-agent/). Replace `ReplaceMe` with your user agent.
 
 #### **The following settings are under the `Options` category**:
 Settings within this category are _not mandatory to modify_ and can be left on default values.
 
-4. `download_mode`: Determines what parts of a fansly creator's content should be scraped. You can choose from the following values: `Normal, Timeline, Messages, Single or Collection`. **Only one value can be set at a time!**
+4. `download_mode`: Determines what parts of a fansly creator's content should be scraped. You can choose from the following values:
+   - `Normal`: Downloads Timeline + Messages one after another.
+   - `Timeline`: Scrapes only the creator's timeline content.
+   - `Messages`: Scrapes only the creator's messages content.
+   - `Single`: Fetch a single post by the post's ID. Click on a post to see its ID in the url bar e.g. ``../post/1283493240234``
+   - `Collection`: Download all content listed within the ["Purchased Media Collection"](https://fansly.com/collection)
+
+   **Note:** Only one value can be set at a time!
 
 5. `show_downloads`: Decides whether the downloaded file names are visible during the scraping process. Set it to either `True` **or** `False`.
 
