@@ -50,7 +50,7 @@ Settings within this category are _not mandatory to modify_ and can be left on d
 10. `separate_previews`: Determines whether the downloads from previews should be categorized into subfolders. Set it to either `True` **or** `False`.
 11. `separate_timeline`: Determines whether the downloads from timeline should be categorized into subfolders. Set it to either `True` **or** `False`.
 
-12. `utilize_duplicate_threshold`: Prevents unnecessary computation or requests to fansly. Set it to either `True` **or** `False`. The only time you would ever want to disable this, is when you were recently downloading something and in the middle of the download fansly-downloader crashed and now you want to complete downloading to the end of the content (e.g. last 50% of content).
+12. `utilize_duplicate_threshold`: Prevents unnecessary computation or requests to fansly. Set it to either `True` **or** `False`. The only time you would ever want to disable this, is when you were recently downloading something and in the middle of the download fansly-downloader crashed and now you want to complete downloading e.g. the last 50% of remaining content.
 
 #### **The following setting is under the `Other` category**:
 
