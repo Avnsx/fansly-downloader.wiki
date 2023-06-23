@@ -19,7 +19,7 @@ To be able to use fansly-downloader at all, you are _forcefully required to repl
 
 #### **Here's a breakdown of the different settings**:
 
-1. `TargetedCreator > username`: Determines the name of the creator you want to scrape. Replace `ReplaceMe` with the desired creator's name.
+1. `TargetedCreator > username`: Determines the name of the creator you want to scrape. Replace `ReplaceMe` with the desired creator's name, only one username at a time!
 
 2. `MyAccount > authorization_token`: Requires your fansly authentication token. Replace `ReplaceMe` with your own [authorization token](https://github.com/Avnsx/fansly-downloader/wiki/Get-Started#manual-set-up).
 
