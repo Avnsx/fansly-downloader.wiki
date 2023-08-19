@@ -13,8 +13,8 @@ Hey if you landed here, you'll unfortunately have to spend a handful of minutes 
    console.clear(); // cleanup console
    const activeSession = localStorage.getItem("session_active_session"); // get required key
    const { token } = JSON.parse(activeSession); // parse the json data
-   console.log('%c➡️ Authorization_Token =', 'font-size: 12px; color: limegreen; font-weight: bold;', token); // print token
-   console.log('%c➡️ User_Agent =', 'font-size: 12px; color: yellow; font-weight: bold;', navigator.userAgent); // print user-agent
+   console.log('%c➡️ Authorization_Token =', 'font-size: 12px; color: limegreen; font-weight: bold;', token); // show token
+   console.log('%c➡️ User_Agent =', 'font-size: 12px; color: yellow; font-weight: bold;', navigator.userAgent); // show user-agent
 
 1. The code should now visually display you the required authorization token & your browsers user-agent, inside the browser console
 1. Open fansly scrapers _config.ini_ file with any text editor and paste both values, into their respective fields inside the config file & save it
