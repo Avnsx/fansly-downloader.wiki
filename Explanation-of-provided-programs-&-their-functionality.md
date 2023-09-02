@@ -52,6 +52,8 @@ Settings within this category are _not mandatory to modify_ and can be left on d
 
 12. `utilize_duplicate_threshold`: Prevents unnecessary computation or requests to fansly. Set it to either `True` (Recommended) **or** `False`. Enabling this feature reduces the workload for fansly downloader when updating previous download folders, leading to faster completion times. However, it does come with the trade-off of not attempting to search for the last 50% of remaining content if a significant amount of duplicate media has already been identified during the first half of the scraping process.
 
+13. `metadata_handling`: Setting this to `Advanced`, will embed the media ID and filehash as Exif metadata in the files. Opting for `Simple` will incorporate them into the file's name.
+
 #### **The following setting is under the `Other` category**:
 
-13. `version`: Indicates the version of the program. It is automatically changed by the system, so you should not edit it manually.
+14. `version`: Indicates the version of the program. It is automatically changed by the system, so you should not edit it manually.
